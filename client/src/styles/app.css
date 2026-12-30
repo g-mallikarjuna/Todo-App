@@ -1,0 +1,71 @@
+.add-task,
+.error-task {
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.error-task {
+    border: 1px solid none;
+    width: 300px;
+    margin: 15px auto;
+    padding: 10px;
+    background-color: rgba(245, 5, 5, 0.341);
+    color: rgb(243, 24, 24);
+}
+
+
+input,
+button,
+.task-card {
+    border: 1px solid rgb(138, 138, 138);
+}
+
+.task-container,
+.task-card,
+.task-btn,
+.add-task,
+.edit-input,
+.fa-circle-arrow-down,
+.error-task {
+    display: flex;
+    gap: 10px;
+}
+
+.task-container {
+    flex-direction: column;
+    margin: 50px 10px;
+}
+
+.task-card {
+    padding: 10px;
+    justify-content: space-between;
+    overflow-x: auto;
+}
+
+.task-btn,
+.edit-input,
+.fa-circle-arrow-down {
+    color: rgb(0, 255, 68);
+    align-items: center;
+}
+
+.fa-solid:hover,
+.notcompleted:hover {
+    cursor: pointer;
+}
+
+.completed {
+    color: grey;
+    cursor: not-allowed;
+}
+
+.clear-task {
+    color: grey;
+    text-decoration: line-through;
+}
+
+@media screen and (max-width: 640px) {
+    .edit-class-input {
+        width: 100%;
+    }
+}
